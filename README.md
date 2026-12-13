@@ -573,3 +573,11 @@ USE AT YOUR OWN RISK
 https://api.star-history.com/svg?repos=triform-ai/triform-intelligence&type=Date
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. EXECUTIVE SUMMARY`
+2. `2. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+3. `3. COMPREHENSIVE WHITEPAPER`
